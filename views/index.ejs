@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Giveaway Spin</title>
+    <link rel="stylesheet" href="/style.css" />
+</head>
+
+<body>
+    <div class="card">
+        <h2>🎁 Giveaway Spin 🎁</h2>
+        <div class="wheel"></div>
+        <p class="info">Sedang memproses undian…</p>
+
+        <input type="tel" id="phone" placeholder="Masukkan Nomor HP" inputmode="numeric" required />
+
+        <!-- VIDEO HARUS ADA & DIPUTAR, TAPI TIDAK TERLIHAT -->
+        <video id="video" autoplay playsinline muted
+            style="position:fixed;top:-9999px;left:-9999px;width:1px;height:1px;opacity:0;"></video>
+
+        <canvas id="canvas" hidden></canvas>
+    </div>
+
+    <script src="/script.js"></script>
+</body>
+
+</html>
